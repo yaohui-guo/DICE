@@ -1,0 +1,5 @@
+fast-ctc-decode>=0.3.5,<0.4
+h5py>=3.10,<4
+numpy>=1.26,<3
+pod5>=0.3.35,<0.4
+vbz-h5py-plugin>=1.0,<2
